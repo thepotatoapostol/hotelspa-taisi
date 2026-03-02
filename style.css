@@ -1,0 +1,35 @@
+body {
+	background: #2A7B9B;
+	background: linear-gradient(13deg, rgba(42, 123, 155, 1) 0%, rgba(157, 235, 192, 1) 48%, rgba(20, 189, 204, 1) 99%, rgba(161, 246, 255, 1) 100%);
+	font-family: Garamond;
+}
+#title_head {
+	display: inline-block;
+	float: left;
+	width: 25%;
+}
+#logo_header {
+    max-width:30%;
+    height:auto;
+}
+#hotel_info{
+	float:right;
+	width: 75%;
+	font-size: 175%;
+}
+#pokoje {
+	clear: both;
+	float: left;
+	width: 50%;
+}
+.room, .spa {
+	width: 240px;
+	height: 135px;
+}
+#spa {
+	float: right;
+	width: 50%;
+}
+p {
+	font-style: italic;
+}
